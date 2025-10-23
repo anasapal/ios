@@ -1,0 +1,45 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/fonts/Roboto-Bold.otf",
+      "sha1": "1cdf1651645ed323c6c37e6eb1663ab27dcd3bd6"
+    },
+    {
+      "path": "assets/fonts/Roboto-Light.otf",
+      "sha1": "6240bbd2192a76acfcd30c5cf7ddf8f1f84be4ca"
+    },
+    {
+      "path": "assets/fonts/Roboto-Medium.otf",
+      "sha1": "18584fcc6d1f62a59a1fdffed274b837e4ebb89d"
+    },
+    {
+      "path": "assets/fonts/Roboto-Regular.otf",
+      "sha1": "df01152360e0d34c8f39a7a2d1d8cbd4779c7b55"
+    },
+    {
+      "path": "assets/fonts/RobotoCondensed-Bold.otf",
+      "sha1": "9c739c55dcefbc1543f8e7e1fdde78f2452025a2"
+    },
+    {
+      "path": "assets/fonts/RobotoCondensed-Bold.ttf",
+      "sha1": "97289a9d7448164e46ea8b3107a24ac1807f6c0e"
+    },
+    {
+      "path": "assets/fonts/RobotoCondensed-Light.otf",
+      "sha1": "7d345c328d3ef509afbca0da9548386703a2c2dc"
+    },
+    {
+      "path": "assets/fonts/RobotoCondensed-Light.ttf",
+      "sha1": "b65ec310689040b32a54e62269e8b83e3c40f89e"
+    },
+    {
+      "path": "assets/fonts/RobotoCondensed-Regular.otf",
+      "sha1": "94eb485e828fc7f0d59ec3973f70430e6d6626a6"
+    },
+    {
+      "path": "assets/fonts/RobotoCondensed-Regular.ttf",
+      "sha1": "8e3b1c2ac207f652b67855020cf731cd600942f5"
+    }
+  ]
+}
